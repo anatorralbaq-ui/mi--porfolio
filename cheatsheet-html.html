@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía HTML5 | Mi Portfolio</title>
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+
+  <div id="header"></div>
+
+  <main class="section">
+    <h1>Cheatsheet de HTML5</h1>
+    <p>Una guía rápida de las etiquetas y estructuras más utilizadas en HTML5.</p>
+
+    <nav class="cheatsheet-nav" aria-label="Navegación de la guía">
+      <a href="#estructura">Estructura</a>
+      <a href="#textos">Textos</a>
+      <a href="#enlaces">Enlaces e imágenes</a>
+      <a href="#listas">Listas</a>
+      <a href="#formularios">Formularios</a>
+      <a href="#semantica">Semántica</a>
+    </nav>
+
+    <section id="estructura">
+      <h2>Estructura básica</h2>
+      <pre><code>&lt;!DOCTYPE html&gt;
+     &lt;html lang="es"&gt;
+     &lt;head&gt;
+     &lt;meta charset="UTF-8"&gt;
+     &lt;title&gt;Mi página&lt;/title&gt;
+     &lt;/head&gt;
+     &lt;body&gt;
+     //Contenido de la página
+     &lt;/body&gt;
+     &lt;/html&gt;</code></pre>
+    </section>
+
+    <section id="textos">
+      <h2>Textos y encabezados</h2>
+      <pre><code>&lt;h1&gt;Título principal&lt;/h1&gt;
+     &lt;h2&gt;Subtítulo&lt;/h2&gt;
+     &lt;p&gt;Este es un párrafo.&lt;/p&gt;
+     &lt;strong&gt;Texto importante&lt;/strong&gt;
+     &lt;em&gt;Texto enfatizado&lt;/em&gt;</code></pre>
+    </section>
+
+    <section id="enlaces">
+      <h2>Enlaces e imágenes</h2>
+      <pre><code>&lt;a href="https://ejemplo.com"&gt;Visitar web&lt;/a&gt;
+    &lt;img src="imagen.jpg" alt="Descripción"&gt;</code></pre>
+    </section>
+
+    <section id="listas">
+      <h2>Listas</h2>
+      <pre><code>&lt;ul&gt;
+  &lt;li&gt;Elemento&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;ol&gt;
+  &lt;li&gt;Primer elemento&lt;/li&gt;
+  &lt;/ol&gt;</code></pre>
+    </section>
+
+    <section id="formularios">
+      <h2>Formularios</h2>
+      <pre><code>&lt;form&gt;
+  &lt;label for="nombre"&gt;Nombre&lt;/label&gt;
+  &lt;input id="nombre" type="text"&gt;
+  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+  &lt;/form&gt;</code></pre>
+    </section>
+
+    <section id="semantica">
+      <h2>Etiquetas semánticas</h2>
+      <pre><code>&lt;header&gt;Cabecera&lt;/header&gt;
+    &lt;nav&gt;Navegación&lt;/nav&gt;
+    &lt;main&gt;Contenido principal&lt;/main&gt;
+    &lt;section&gt;Sección&lt;/section&gt;
+    &lt;article&gt;Artículo&lt;/article&gt;
+    &lt;footer&gt;Pie de página&lt;/footer&gt;</code></pre>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+</body>
+</html>

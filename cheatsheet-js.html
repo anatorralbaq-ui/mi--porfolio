@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía JavaScript | Mi Portfolio</title>
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+
+  <div id="header"></div>
+
+  <main class="section">
+    <h1>Cheatsheet de JavaScript</h1>
+    <p>Una guía rápida de los conceptos fundamentales de JavaScript.</p>
+
+    <nav class="cheatsheet-nav" aria-label="Navegación de la guía">
+      <a href="#variables">Variables</a>
+      <a href="#datos">Tipos de datos</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#condicionales">Condicionales</a>
+      <a href="#bucles">Bucles</a>
+      <a href="#arrays">Arrays</a>
+      <a href="#dom">DOM</a>
+    </nav>
+
+    <section id="variables">
+      <h2>Variables</h2>
+      <pre><code>let nombre = "Ana";
+const edad = 25;
+var ciudad = "Madrid";</code></pre>
+    </section>
+
+    <section id="datos">
+      <h2>Tipos de datos</h2>
+      <pre><code>const texto = "Hola";
+const numero = 10;
+const activo = true;
+const lista = [1, 2, 3];
+const persona = {
+  nombre: "Ana",
+  edad: 25
+};</code></pre>
+    </section>
+
+    <section id="funciones">
+      <h2>Funciones</h2>
+      <pre><code>function saludar(nombre) {
+  return `Hola, ${nombre}`;
+}
+
+const sumar = (a, b) => a + b;</code></pre>
+    </section>
+
+    <section id="condicionales">
+      <h2>Condicionales</h2>
+      <pre><code>const edad = 18;
+
+if (edad >= 18) {
+  console.log("Mayor de edad");
+} else {
+  console.log("Menor de edad");
+}</code></pre>
+    </section>
+
+    <section id="bucles">
+      <h2>Bucles</h2>
+      <pre><code>for (let i = 0; i < 5; i++) {
+  console.log(i);
+}
+
+const nombres = ["Ana", "Luis"];
+nombres.forEach((nombre) => {
+  console.log(nombre);
+});</code></pre>
+    </section>
+
+    <section id="arrays">
+      <h2>Arrays y métodos</h2>
+      <pre><code>const numeros = [1, 2, 3, 4];
+
+const dobles = numeros.map(n => n * 2);
+const pares = numeros.filter(n => n % 2 === 0);
+const encontrado = numeros.find(n => n > 2);</code></pre>
+    </section>
+
+    <section id="dom">
+      <h2>Manipulación del DOM</h2>
+      <pre><code>const titulo = document.querySelector("h1");
+
+titulo.textContent = "Nuevo título";
+
+const boton = document.querySelector("button");
+
+boton.addEventListener("click", () => {
+  alert("¡Hola!");
+});</code></pre>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+</body>
+</html>
+

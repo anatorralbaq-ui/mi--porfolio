@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulario de Contacto">
+
+  <link
+    rel="icon"
+    href="https://res.cloudinary.com/dozmlfjcl/image/upload/v1773139304/favicon.ico_szzjsn.png"
+    type="image/x-icon"
+  >
+
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/styles.css">
+
+  <script type="module" src="./js/main.js"></script>
+
+  <title>Contacto | Ana Torralba</title>
+</head>
+
+<body>
+
+  <div id="header"></div>
+
+  <main class="container">
+
+    <h1>Formulario de contacto</h1>
+
+    <section class="section contact-section">
+
+      <h2>Enviar mensaje</h2>
+
+      <form action="https://formsubmit.co/queproin@hotmail.com" method="POST">
+
+        <input type="hidden" name="_subject" value="Nuevo mensaje desde CV Portfolio">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+
+        <fieldset>
+
+          <legend>Datos Personales</legend>
+
+          <div>
+            <label for="nombre">Nombre completo:</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Ana Torralba"
+              required
+            >
+          </div>
+
+          <div>
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="ana@ejemplo.com"
+              required
+            >
+          </div>
+
+          <div>
+            <label for="asunto">Asunto:</label>
+            <input
+              type="text"
+              id="asunto"
+              name="asunto"
+              required
+            >
+          </div>
+
+          <div>
+            <label for="mensaje">Mandar mensaje:</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="5"
+              cols="50"
+              placeholder="Escribe tu mensaje aquí"
+              required
+            ></textarea>
+          </div>
+
+          <div>
+            <button type="submit">Enviar Mensaje</button>
+          </div>
+
+        </fieldset>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <div id="footer"></div>
+
+</body>
+</html>
