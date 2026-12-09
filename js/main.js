@@ -1,7 +1,7 @@
 import { header, footer } from "./templates/template.js";
 import darkmode from "./utils/darkmode.js";
 import menu from "./utils/menu.js";
-import skillsList from "./utils/skillsList.js";
+import skillsList from "./utils/SkillsList.js";
 import renderCheatsheets from "./utils/cheatsheetsList.js";
 import resourcesGenerator from "./utils/resourcesGenerator.js";
 import projectsList from "./utils/projectslist.js";
